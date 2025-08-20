@@ -1,0 +1,877 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "maven pro",sans-serif;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+body {
+    overflow-x: hidden;
+}
+.container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    height: 100px;
+    gap: 27rem;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.37);
+    background-color: #fff;
+}
+.logo img{
+    width: 100px;
+    height: 90px;
+}
+.nav-links{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    
+}
+.nav-links li a{
+    color: #212529;
+    font-weight: 500;
+    position: relative;
+}
+.nav-links a:hover{
+    color: #cc9b40;
+}
+.nav-links a::after{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2.5px;
+    bottom: -5px;
+    left: 0;
+    background-color: #cc9b40;
+    transition: width 0.3s linear;
+}
+.nav-links a:hover::after{
+    width: 100%;
+}
+.ham-bar{
+    display: none ;
+    font-size: 2rem;
+    color: #212529;
+}
+.hero-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20rem;
+    align-items: center;
+    padding-top: 6rem;
+}
+.hero-content{
+    width: 40%;
+    position: relative;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.5;
+    
+}
+.hero-content h1{
+    font-size: 3rem;
+    
+}
+.hero-content p{
+    font-size: 1.2rem;
+    margin-left: 2rem;
+    font-family: sans-serif;
+}
+.hero-content input{
+    width: 250px;
+    height: 45px;
+    border: none;
+    background-color: #474559;
+    color: #fff;
+    margin-top: 1.2rem;
+    font-size: 1.3rem;
+    font-weight: 500;
+    padding: 10px 10px;
+    border-radius: 15px;
+    transition: all 0.3s linear;
+}
+.hero-content input:hover{
+    background-color: #cc9b40;
+    cursor: pointer;
+}
+.hero-img{
+    width: 50%;
+    height: auto;
+}
+.hero-img img{
+    width: 100%;
+    height: 500px;
+}
+/* biographical-section */
+.about-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 7rem;
+}
+.heading{
+    width: 100%;
+    text-align: center;
+}
+#bio-png{
+    width: 25rem;
+}
+span{
+    color: #cc9b40;
+}
+.basic-information{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0rem;
+    align-items: center;
+    margin-top: 3rem;
+    height: auto;
+}
+.img{
+    width: 45%;
+    
+
+}
+.about{
+    width: 45%;
+    margin-left: -16rem;
+}
+.about p{
+ font-size: 1.2rem;
+ font-family: sans-serif;
+ line-height: 1.5;
+}
+.img img{
+width: 65%;
+height: 430px;
+border: 2px solid black;
+border-radius: 5px;
+}
+.life{
+    width: 85%;
+    height: auto;
+    margin-top: 3rem;
+    border-radius: 10px;
+    /* box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.301);; */
+}
+.life h3{
+    font-size: 2.5rem;
+    margin-left: 3rem;
+    margin-top: 2rem; 
+}
+.life p{
+    margin-left: 3rem;
+    margin-top: 2rem;
+    margin-right: 3rem;
+    line-height: 1.5;
+    font-size: 1.2rem;
+    font-weight: 200;
+    font-family: sans-serif;
+}
+.work{
+     width: 85%;
+    height: auto;
+    margin-top: 3rem;
+    border-radius: 10px;
+}
+.work h3{
+    font-size: 2rem;
+    margin-top: 2rem;
+    margin-left: 3rem;
+}
+.work p{
+    margin-left: 3rem;
+    margin-top: 2rem;
+    margin-right: 3rem;
+    margin-bottom: 3rem;
+    line-height: 1.5;
+    font-size: 1.2rem;
+    font-weight: 200;
+    font-family: sans-serif;
+}
+/* discovery-section */
+.discovery-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+    justify-content: space-evenly;
+    align-items: center;
+    padding-top: 5rem;
+    border: none;
+    background-color: #fff
+  
+}
+#marie-png{
+    width: 25rem;
+}
+.cards{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.radioactivity{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 40%;
+    height: auto;
+    margin-top: -4rem;
+    gap: 40px;
+}
+.card-1{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    background-color: gainsboro;
+    padding: 10px;
+    border-radius: 10px;
+}
+.card-1 img{
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+    transition: all 0.3s ease-in;
+}
+.card-1 img:hover{
+    cursor: pointer;
+
+}
+.radio-content{
+    line-height: 1.5;
+    
+}
+.radio-content p{
+    font-family: sans-serif;
+    
+}
+.radio-content input{
+    height: 40px;
+    width: 150px;
+    margin-top: 2rem;
+    border-radius: 15px;
+    border: none;
+    background-color: #474559;
+    color: #fff;
+    transition: all 0.3s linear;
+    font-family: sans-serif;
+}
+.radio-content input:hover{
+    cursor: pointer;
+    background-color: #cc9b40;
+}
+.radioactivity-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 40%;
+    height: auto;
+    margin-top: 6rem;
+    gap: 40px;
+
+}
+.radiation-content{
+    line-height: 1.5;
+}
+/* other-pages */
+.radiation{
+    width: 100%;
+    padding-top: 150px;
+    height: 500px;
+    text-align: center;
+}
+
+#p{
+  margin-top: 1rem;
+}
+.radiation-content p{
+    margin-left: 9rem;
+    margin-right: 7rem;
+    font-family: sans-serif;
+    text-align: start;
+    font-size: 1.2rem;
+    line-height: 1.5;
+
+}
+.gallery{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5rem;
+    gap: 0;
+    flex-wrap: wrap;
+}
+#img-1{
+    width: 230px;
+    height: 300px;
+    
+}
+#img-2{
+    width: 230px;
+    height: 300px;
+    margin-left: 15px;
+}
+#img-3{
+    width: 460px;
+    height:280px;
+    margin-left: 10px;
+    margin-top: -19px;
+}
+#img-4{
+    width: 470px;
+    height:280px;
+}
+#img-5{
+    width: 220px;
+    height: 300px;
+    margin-left: 15px;
+    margin-top: -5px;
+}
+#img-6{
+    width: 220px;
+    height: 300px;
+    margin-left: 15px;
+    margin-top: -5px;
+}
+/* awards-section */
+.award-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+    justify-content: space-evenly;
+    align-items: center;
+    padding-top: 5rem;
+    border: none;
+    background-color: #fff
+}
+#award-png{
+    width: 25rem;
+}
+.physics{
+    width: 80%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: auto;
+    border: 2px solid #cc9b40;
+    margin-top: 2rem;
+}
+.phy-img img{
+    width: 250px;
+    height: 250px;
+}
+.physics-content{
+    line-height: 1.5;
+}
+.physics-content h2{
+    margin-top: -6rem;
+}
+.physics-content p{
+    font-family: sans-serif;
+    font-size: 1.2rem;
+    margin-top: 2rem;
+}
+.chemistry{
+    width: 80%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: auto;
+    border: 2px solid #cc9b40;
+    margin-top: 6rem;
+}
+.chem-img img{
+    width: 250px;
+    height: 250px;
+}
+.chemistry-content{
+    line-height: 1.5;
+}
+.chemistry-content h2{
+    margin-top: -6rem;
+}
+.chemistry-content p{
+    font-family: sans-serif;
+    font-size: 1.2rem;
+    margin-top: 2rem;
+}
+/* gallery-section */
+#ga-png{
+    width: 25rem;
+}
+.gallery-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    align-items: center;
+    margin-top: 10rem;
+    border: none;
+    background-color: #fff
+}
+.gallery-section img{
+     width: 25rem;
+}
+.gallery-2{
+    display: flex;
+    width: 95%;
+    flex-wrap: wrap;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    margin-top: 6rem;
+    background-color: #fff;
+    
+}
+.gallery-2 img{
+    width: 300px;
+    height: 250px;
+    margin:1rem ;
+    border-radius: 5px;
+    border: 1px solid black;
+    transition: all 0.5s linear;
+}
+#gr1{
+    height: 400px;
+}
+#gr2{
+    height: 400px;
+    margin-top: 5rem;
+}
+#gr3{
+    height: 450px;
+    margin-top: 4rem;
+}
+#gr4{
+    height: 400px;
+    margin-top: -5rem;
+}
+#gr5{
+    height: 350px;
+    width: 350px;
+    margin-top: 2rem;
+}
+#gr6{
+   height: 450px;
+    margin-top: 1rem; 
+}
+#gr7{
+    height:400px ;
+    margin-top: -9rem;
+}
+#gr8{
+    height: 450px;
+}
+#gr9{
+    height: 389px;
+    width: 400px;
+}
+.gallery-2 img:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+/* footer-section*/
+
+footer {
+  background-color: #212529;
+  color: #ffffff;
+  padding: 40px 20px 20px 20px;
+  margin-top: 5rem;
+  font-family: "Maven Pro", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 40px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 30px;
+}
+
+.footer-logo h2 {
+  font-size: 24px;
+  color: #cc9b40;
+  margin-bottom: 10px;
+}
+
+.footer-logo p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.footer-links h3,
+.footer-quote h3 {
+  font-size: 18px;
+  color: #cc9b40;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 6px 0;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #cc9b40;
+}
+
+.footer-quote p {
+  font-style: italic;
+  margin-bottom: 5px;
+}
+
+.footer-quote span {
+  display: block;
+  font-size: 14px;
+  margin-top: 5px;
+  color: #aaa;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+  color: #ccc;
+  margin-top: 20px;
+}
+
+/* responsive */
+@media(max-width:768px){
+    .ham-bar{
+        font-size: 1.9rem;
+        display: block;
+        cursor: pointer;
+    }
+    .logo{
+        font-size: 1.9rem;
+        display: flex;
+    }
+    .nav-links{
+        position: absolute;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: 600px;
+        flex-direction: column;
+        align-items: center;
+        padding: 50px 0;
+        transition: left 0.3s ease;
+        background-color: #fff;
+    }
+    .nav-links.active{
+        left: 0;
+    }
+    .nav-links li{
+        margin: 15px 0;
+    }
+    /* hero-section */
+    .hero-section {
+    flex-direction:column-reverse ;
+    column-gap: 0;
+    text-align: center;
+    padding-top: 100px;
+    height: 400px;
+  }
+   
+  .hero-content{
+   position: absolute ;
+   color: #fff;
+   text-align: center;
+  }
+  
+  .hero-content{
+    padding-top: 120px;
+    width: 100%;
+    line-height: 1.5;
+    
+  }
+  .hero-img{
+    width: 100%;
+    height: 400px;
+  }
+   .hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0px;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(35, 45, 57, 0.712);
+    }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+    color: #cc9b40;
+    position: relative;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .hero-content .btn {
+    margin: 0 auto;
+  }
+  /* biographical-section */
+  #bio-png{
+    width: 20rem;
+    margin-top: 5rem;
+  }
+  .basic-information{
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 2rem;
+  }
+  .img{
+    width: 50%;
+    margin-left: 0rem;
+    
+  }
+  .img img{
+    height: 23rem;
+  }
+  .about{
+    margin-left: -5rem;
+    line-height: 1;
+    
+  }
+  .about p{
+    font-size: 0.85rem;
+  }
+  .life{
+    width: 100%;
+  }
+  .work{
+    width: 100%;
+  }
+  .life p{
+    font-size: 0.85rem;
+  }
+  .work p{
+    font-size: 0.85rem;
+  }
+/* discoveries */
+#marie-png{
+    width: 20rem;
+}
+.radioactivity{
+    width: 90%;
+    padding-top: 8rem;
+}
+.radioactivity-2{
+    width: 90%;
+    padding-top: -1rem;
+}
+.cards{
+    flex-direction: column;
+}
+/* awards */
+.physics{
+    height: auto;
+    width: 90%;
+    padding: 10px;
+    line-height: 1;
+}
+.physics-content h2{
+    margin-top: 1rem;
+   font-size: 1rem;
+}
+.physics-content p{
+    font-size: 0.85rem;
+}
+.phy-img img{
+    width: 200px;
+    height: 200px;
+}
+.chemistry{
+   height: auto;
+    width: 90%;
+    padding: 10px;
+    line-height: 1; 
+}
+.chemistry-content h2{
+     margin-top: 1rem;
+    font-size: 1rem;
+}
+.chemistry-content p{
+    font-size: 0.85rem;
+}
+.chem-img img{
+    width: 200px;
+    height: 200px;
+}
+#award-png{
+    width: 20rem;
+}
+/* galler-2 */
+.gallery-section{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-top: 8rem; */
+    border: none;
+    background-color: #fff
+}
+.gallery-2{
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    
+    background-color: #fff;
+    
+}
+
+#gr1{
+    height: 300px;
+    width: 200px;
+}
+#gr2{
+    height: 240px;
+    width: 200px;
+    margin-top: 10px;
+}
+#gr3{
+    height: 230px;
+    width: 200px;
+    margin-top: 50px;
+}
+#gr4{
+    height: 250px;
+    width: 200px;
+    margin-top: -20px;
+}
+#gr5{
+    height: 290px;
+    width: 200px;
+}
+#gr6{
+   height: 300px;
+    width: 200px;; 
+}
+#gr7{
+    height: 300px;
+    width: 200px;
+    margin-top: 30px;
+}
+#gr8{
+    height: 320px;
+    width: 200px;
+}
+#gr9{
+    height: 200px;
+    width: 400px;
+}
+#ga-png{
+    width: 20rem;
+}
+/* other-pages */
+.radiation{
+    width: 100%;
+    padding-top: 150px;
+    height: 500px;
+    text-align: center;
+}
+
+#p{
+  margin-top: 1rem;
+  
+}
+.radiation-content p{
+    margin-left: 2rem;
+    margin-right: 2rem;
+    font-family: sans-serif;
+    text-align: start;
+    font-size: 1rem;
+    line-height: 1.5;
+
+}
+.gallery{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5rem;
+    gap: 0;
+    flex-wrap: wrap;
+}
+#img-1{
+    width: 100px;
+    height: 150px;
+    
+}
+#img-2{
+    width: 100px;
+    height: 150px;
+    margin-left: 10px;
+}
+#img-3{
+    width: 220px;
+    height:150px;
+    margin-left: 10px;
+    margin-top: -6px;
+}
+#img-4{
+    width: 212px;
+    height:150px;
+    margin-left: 0;
+    margin-top: 5px;
+}
+#img-5{
+    width: 100px;
+    height: 150px;
+    margin-left: 10px;
+    margin-top: -5px;
+}
+#img-6{
+    width: 100px;
+    height: 150px;
+    margin-left: 15px;
+    margin-top: -5px;
+}
+}
